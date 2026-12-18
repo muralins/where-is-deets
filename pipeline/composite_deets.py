@@ -27,9 +27,11 @@ TARGET_H = 1340
 
 def find_artifact_image(scene_id: str) -> Path:
     prefix = scene_id.replace("-", "_")
-    matches = sorted(ARTIFACT_DIR.glob(f"{prefix}_*.jpg"))
+    matches = sorted(ARTIFACT_DIR.glob(f"cartoon_{prefix}_*.jpg"))
     if not matches:
-        raise FileNotFoundError(f"No generated image found for {scene_id} (prefix {prefix}_*.jpg)")
+        matches = sorted(ARTIFACT_DIR.glob(f"{prefix}_*.jpg"))
+    if not matches:
+        raise FileNotFoundError(f"No generated image found for {scene_id} (prefix cartoon_{prefix}_*.jpg)")
     return matches[-1]
 
 
@@ -44,9 +46,9 @@ def pick_positions(rng: random.Random, count: int) -> list[tuple[float, float, f
         ny = rng.uniform(0.14, 0.88)
         if any(math.hypot(nx - px, (ny - py) / (TARGET_W / TARGET_H)) < min_dist for px, py, _, _ in pts):
             continue
-        # Varied height: 58..88 px (challenging but clearly visible when zooming/scanning)
-        h_px = rng.uniform(58, 88)
-        angle = rng.uniform(-10, 10)
+        # Varied height: 48..74 px (blends naturally into busy cartoon jungle)
+        h_px = rng.uniform(48, 74)
+        angle = rng.uniform(-12, 12)
         pts.append((nx, ny, h_px, angle))
     if len(pts) < count:
         raise RuntimeError(f"Could only place {len(pts)}/{count} sprites")

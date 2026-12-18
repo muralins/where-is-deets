@@ -3,7 +3,7 @@ import type { Scene } from './types';
 
 // Bump ASSET_V whenever scene art changes — busts browser/CDN image cache so
 // players always get the latest pictures (same filenames would otherwise stick).
-const ASSET_V = '6';
+const ASSET_V = '7';
 export const SCENES: Scene[] = (scenesData as Scene[]).map((s) => ({
   ...s,
   image: `${s.image}?v=${ASSET_V}`,
