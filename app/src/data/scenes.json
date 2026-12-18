@@ -1,0 +1,925 @@
+[
+  {
+    "id": "arenal-volcano-lava-trail",
+    "title": "Arenal Volcano Lava Trail",
+    "theme": "arenal",
+    "fryCount": 6,
+    "image": "/scenes/arenal-volcano-lava-trail.webp",
+    "fryBoxes": [
+      {
+        "x": 0.5125,
+        "y": 0.4623,
+        "r": 0.025
+      },
+      {
+        "x": 0.3501,
+        "y": 0.6601,
+        "r": 0.025
+      },
+      {
+        "x": 0.1815,
+        "y": 0.5757,
+        "r": 0.025
+      },
+      {
+        "x": 0.3313,
+        "y": 0.3203,
+        "r": 0.025
+      },
+      {
+        "x": 0.8173,
+        "y": 0.1701,
+        "r": 0.025
+      },
+      {
+        "x": 0.6884,
+        "y": 0.6213,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "arenal-hanging-bridges",
+    "title": "Arenal Hanging Bridges",
+    "theme": "arenal",
+    "fryCount": 7,
+    "image": "/scenes/arenal-hanging-bridges.webp",
+    "fryBoxes": [
+      {
+        "x": 0.1746,
+        "y": 0.6347,
+        "r": 0.025
+      },
+      {
+        "x": 0.5035,
+        "y": 0.2097,
+        "r": 0.025
+      },
+      {
+        "x": 0.3659,
+        "y": 0.8561,
+        "r": 0.025
+      },
+      {
+        "x": 0.7928,
+        "y": 0.1604,
+        "r": 0.025
+      },
+      {
+        "x": 0.3795,
+        "y": 0.3876,
+        "r": 0.025
+      },
+      {
+        "x": 0.7689,
+        "y": 0.6444,
+        "r": 0.025
+      },
+      {
+        "x": 0.6373,
+        "y": 0.5178,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "arenal-lake-overlook",
+    "title": "Arenal Lake Overlook",
+    "theme": "arenal",
+    "fryCount": 6,
+    "image": "/scenes/arenal-lake-overlook.webp",
+    "fryBoxes": [
+      {
+        "x": 0.118,
+        "y": 0.2358,
+        "r": 0.025
+      },
+      {
+        "x": 0.8961,
+        "y": 0.2489,
+        "r": 0.025
+      },
+      {
+        "x": 0.8141,
+        "y": 0.6742,
+        "r": 0.025
+      },
+      {
+        "x": 0.726,
+        "y": 0.4445,
+        "r": 0.025
+      },
+      {
+        "x": 0.5786,
+        "y": 0.8287,
+        "r": 0.025
+      },
+      {
+        "x": 0.2476,
+        "y": 0.5635,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "arenal-hot-springs-jungle",
+    "title": "Arenal Hot Springs Jungle",
+    "theme": "arenal",
+    "fryCount": 7,
+    "image": "/scenes/arenal-hot-springs-jungle.webp",
+    "fryBoxes": [
+      {
+        "x": 0.1339,
+        "y": 0.6702,
+        "r": 0.025
+      },
+      {
+        "x": 0.7078,
+        "y": 0.5287,
+        "r": 0.025
+      },
+      {
+        "x": 0.4049,
+        "y": 0.5889,
+        "r": 0.025
+      },
+      {
+        "x": 0.8774,
+        "y": 0.7949,
+        "r": 0.025
+      },
+      {
+        "x": 0.5,
+        "y": 0.3051,
+        "r": 0.025
+      },
+      {
+        "x": 0.8514,
+        "y": 0.2637,
+        "r": 0.025
+      },
+      {
+        "x": 0.6964,
+        "y": 0.1939,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "arenal-canopy-walkway",
+    "title": "Arenal Canopy Walkway",
+    "theme": "arenal",
+    "fryCount": 6,
+    "image": "/scenes/arenal-canopy-walkway.webp",
+    "fryBoxes": [
+      {
+        "x": 0.8167,
+        "y": 0.7953,
+        "r": 0.025
+      },
+      {
+        "x": 0.1955,
+        "y": 0.3226,
+        "r": 0.025
+      },
+      {
+        "x": 0.2143,
+        "y": 0.7702,
+        "r": 0.025
+      },
+      {
+        "x": 0.7288,
+        "y": 0.2863,
+        "r": 0.025
+      },
+      {
+        "x": 0.4694,
+        "y": 0.2878,
+        "r": 0.025
+      },
+      {
+        "x": 0.4321,
+        "y": 0.6541,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "arenal-observatory-ridge",
+    "title": "Arenal Observatory Ridge",
+    "theme": "arenal",
+    "fryCount": 7,
+    "image": "/scenes/arenal-observatory-ridge.webp",
+    "fryBoxes": [
+      {
+        "x": 0.4707,
+        "y": 0.828,
+        "r": 0.025
+      },
+      {
+        "x": 0.0877,
+        "y": 0.7861,
+        "r": 0.025
+      },
+      {
+        "x": 0.6524,
+        "y": 0.647,
+        "r": 0.025
+      },
+      {
+        "x": 0.4377,
+        "y": 0.284,
+        "r": 0.025
+      },
+      {
+        "x": 0.1017,
+        "y": 0.4456,
+        "r": 0.025
+      },
+      {
+        "x": 0.7732,
+        "y": 0.2207,
+        "r": 0.025
+      },
+      {
+        "x": 0.8862,
+        "y": 0.4887,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "arenal-bamboo-fern-grove",
+    "title": "Arenal Bamboo & Fern Grove",
+    "theme": "arenal",
+    "fryCount": 6,
+    "image": "/scenes/arenal-bamboo-fern-grove.webp",
+    "fryBoxes": [
+      {
+        "x": 0.4252,
+        "y": 0.617,
+        "r": 0.025
+      },
+      {
+        "x": 0.0901,
+        "y": 0.5142,
+        "r": 0.025
+      },
+      {
+        "x": 0.876,
+        "y": 0.1687,
+        "r": 0.025
+      },
+      {
+        "x": 0.2411,
+        "y": 0.4951,
+        "r": 0.025
+      },
+      {
+        "x": 0.581,
+        "y": 0.2144,
+        "r": 0.025
+      },
+      {
+        "x": 0.2287,
+        "y": 0.7722,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-waterfall-basin",
+    "title": "La Fortuna Waterfall Basin",
+    "theme": "la-fortuna",
+    "fryCount": 8,
+    "image": "/scenes/la-fortuna-waterfall-basin.webp",
+    "fryBoxes": [
+      {
+        "x": 0.6757,
+        "y": 0.3116,
+        "r": 0.025
+      },
+      {
+        "x": 0.8152,
+        "y": 0.3547,
+        "r": 0.025
+      },
+      {
+        "x": 0.2211,
+        "y": 0.1785,
+        "r": 0.025
+      },
+      {
+        "x": 0.6482,
+        "y": 0.7096,
+        "r": 0.025
+      },
+      {
+        "x": 0.4286,
+        "y": 0.5432,
+        "r": 0.025
+      },
+      {
+        "x": 0.1481,
+        "y": 0.4524,
+        "r": 0.025
+      },
+      {
+        "x": 0.8974,
+        "y": 0.8527,
+        "r": 0.025
+      },
+      {
+        "x": 0.7897,
+        "y": 0.6526,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-rainforest-river",
+    "title": "La Fortuna Rainforest River",
+    "theme": "la-fortuna",
+    "fryCount": 6,
+    "image": "/scenes/la-fortuna-rainforest-river.webp",
+    "fryBoxes": [
+      {
+        "x": 0.2416,
+        "y": 0.8776,
+        "r": 0.025
+      },
+      {
+        "x": 0.8013,
+        "y": 0.4575,
+        "r": 0.025
+      },
+      {
+        "x": 0.0927,
+        "y": 0.3763,
+        "r": 0.025
+      },
+      {
+        "x": 0.6224,
+        "y": 0.4566,
+        "r": 0.025
+      },
+      {
+        "x": 0.8597,
+        "y": 0.8175,
+        "r": 0.025
+      },
+      {
+        "x": 0.3419,
+        "y": 0.1536,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-sloth-sanctuary",
+    "title": "La Fortuna Sloth Sanctuary",
+    "theme": "la-fortuna",
+    "fryCount": 7,
+    "image": "/scenes/la-fortuna-sloth-sanctuary.webp",
+    "fryBoxes": [
+      {
+        "x": 0.7849,
+        "y": 0.7016,
+        "r": 0.025
+      },
+      {
+        "x": 0.5165,
+        "y": 0.448,
+        "r": 0.025
+      },
+      {
+        "x": 0.1661,
+        "y": 0.7149,
+        "r": 0.025
+      },
+      {
+        "x": 0.6665,
+        "y": 0.5269,
+        "r": 0.025
+      },
+      {
+        "x": 0.8664,
+        "y": 0.4406,
+        "r": 0.025
+      },
+      {
+        "x": 0.3601,
+        "y": 0.2477,
+        "r": 0.025
+      },
+      {
+        "x": 0.6928,
+        "y": 0.1831,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-rope-swing-lagoon",
+    "title": "La Fortuna Rope Swing Lagoon",
+    "theme": "la-fortuna",
+    "fryCount": 6,
+    "image": "/scenes/la-fortuna-rope-swing-lagoon.webp",
+    "fryBoxes": [
+      {
+        "x": 0.4109,
+        "y": 0.3047,
+        "r": 0.025
+      },
+      {
+        "x": 0.6796,
+        "y": 0.4183,
+        "r": 0.025
+      },
+      {
+        "x": 0.4192,
+        "y": 0.6578,
+        "r": 0.025
+      },
+      {
+        "x": 0.158,
+        "y": 0.1886,
+        "r": 0.025
+      },
+      {
+        "x": 0.9189,
+        "y": 0.5031,
+        "r": 0.025
+      },
+      {
+        "x": 0.7645,
+        "y": 0.7942,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-cacao-coffee-forest",
+    "title": "La Fortuna Cacao & Coffee Forest",
+    "theme": "la-fortuna",
+    "fryCount": 7,
+    "image": "/scenes/la-fortuna-cacao-coffee-forest.webp",
+    "fryBoxes": [
+      {
+        "x": 0.3591,
+        "y": 0.3089,
+        "r": 0.025
+      },
+      {
+        "x": 0.8188,
+        "y": 0.3919,
+        "r": 0.025
+      },
+      {
+        "x": 0.429,
+        "y": 0.7352,
+        "r": 0.025
+      },
+      {
+        "x": 0.5556,
+        "y": 0.3671,
+        "r": 0.025
+      },
+      {
+        "x": 0.1639,
+        "y": 0.4468,
+        "r": 0.025
+      },
+      {
+        "x": 0.6653,
+        "y": 0.819,
+        "r": 0.025
+      },
+      {
+        "x": 0.1058,
+        "y": 0.2063,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-mist-valley",
+    "title": "La Fortuna Mist Valley",
+    "theme": "la-fortuna",
+    "fryCount": 6,
+    "image": "/scenes/la-fortuna-mist-valley.webp",
+    "fryBoxes": [
+      {
+        "x": 0.6937,
+        "y": 0.2791,
+        "r": 0.025
+      },
+      {
+        "x": 0.504,
+        "y": 0.2083,
+        "r": 0.025
+      },
+      {
+        "x": 0.5008,
+        "y": 0.5398,
+        "r": 0.025
+      },
+      {
+        "x": 0.4073,
+        "y": 0.782,
+        "r": 0.025
+      },
+      {
+        "x": 0.6791,
+        "y": 0.6711,
+        "r": 0.025
+      },
+      {
+        "x": 0.2365,
+        "y": 0.6629,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-emerald-pool",
+    "title": "La Fortuna Emerald Pool",
+    "theme": "la-fortuna",
+    "fryCount": 7,
+    "image": "/scenes/la-fortuna-emerald-pool.webp",
+    "fryBoxes": [
+      {
+        "x": 0.1537,
+        "y": 0.6578,
+        "r": 0.025
+      },
+      {
+        "x": 0.6068,
+        "y": 0.4644,
+        "r": 0.025
+      },
+      {
+        "x": 0.7489,
+        "y": 0.5409,
+        "r": 0.025
+      },
+      {
+        "x": 0.3252,
+        "y": 0.8361,
+        "r": 0.025
+      },
+      {
+        "x": 0.2782,
+        "y": 0.1807,
+        "r": 0.025
+      },
+      {
+        "x": 0.8429,
+        "y": 0.1483,
+        "r": 0.025
+      },
+      {
+        "x": 0.4414,
+        "y": 0.2843,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "la-fortuna-toucan-ridge",
+    "title": "La Fortuna Toucan Ridge",
+    "theme": "la-fortuna",
+    "fryCount": 6,
+    "image": "/scenes/la-fortuna-toucan-ridge.webp",
+    "fryBoxes": [
+      {
+        "x": 0.8421,
+        "y": 0.4439,
+        "r": 0.025
+      },
+      {
+        "x": 0.1767,
+        "y": 0.556,
+        "r": 0.025
+      },
+      {
+        "x": 0.6545,
+        "y": 0.4367,
+        "r": 0.025
+      },
+      {
+        "x": 0.2704,
+        "y": 0.3101,
+        "r": 0.025
+      },
+      {
+        "x": 0.5057,
+        "y": 0.6527,
+        "r": 0.025
+      },
+      {
+        "x": 0.6467,
+        "y": 0.8695,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-cloud-forest-reserve",
+    "title": "Monteverde Cloud Forest Reserve",
+    "theme": "monteverde",
+    "fryCount": 8,
+    "image": "/scenes/monteverde-cloud-forest-reserve.webp",
+    "fryBoxes": [
+      {
+        "x": 0.1942,
+        "y": 0.5032,
+        "r": 0.025
+      },
+      {
+        "x": 0.4911,
+        "y": 0.2691,
+        "r": 0.025
+      },
+      {
+        "x": 0.8953,
+        "y": 0.6269,
+        "r": 0.025
+      },
+      {
+        "x": 0.6946,
+        "y": 0.6653,
+        "r": 0.025
+      },
+      {
+        "x": 0.502,
+        "y": 0.7277,
+        "r": 0.025
+      },
+      {
+        "x": 0.8918,
+        "y": 0.1462,
+        "r": 0.025
+      },
+      {
+        "x": 0.2891,
+        "y": 0.6926,
+        "r": 0.025
+      },
+      {
+        "x": 0.2178,
+        "y": 0.1927,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-sky-walk-bridges",
+    "title": "Monteverde Sky Walk Bridges",
+    "theme": "monteverde",
+    "fryCount": 7,
+    "image": "/scenes/monteverde-sky-walk-bridges.webp",
+    "fryBoxes": [
+      {
+        "x": 0.2828,
+        "y": 0.2539,
+        "r": 0.025
+      },
+      {
+        "x": 0.7468,
+        "y": 0.693,
+        "r": 0.025
+      },
+      {
+        "x": 0.4397,
+        "y": 0.5781,
+        "r": 0.025
+      },
+      {
+        "x": 0.0911,
+        "y": 0.4668,
+        "r": 0.025
+      },
+      {
+        "x": 0.283,
+        "y": 0.596,
+        "r": 0.025
+      },
+      {
+        "x": 0.352,
+        "y": 0.8164,
+        "r": 0.025
+      },
+      {
+        "x": 0.1436,
+        "y": 0.8447,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-mossy-elfin-forest",
+    "title": "Monteverde Mossy Elfin Forest",
+    "theme": "monteverde",
+    "fryCount": 6,
+    "image": "/scenes/monteverde-mossy-elfin-forest.webp",
+    "fryBoxes": [
+      {
+        "x": 0.3767,
+        "y": 0.8177,
+        "r": 0.025
+      },
+      {
+        "x": 0.5811,
+        "y": 0.4343,
+        "r": 0.025
+      },
+      {
+        "x": 0.3403,
+        "y": 0.5181,
+        "r": 0.025
+      },
+      {
+        "x": 0.0825,
+        "y": 0.7689,
+        "r": 0.025
+      },
+      {
+        "x": 0.2257,
+        "y": 0.3735,
+        "r": 0.025
+      },
+      {
+        "x": 0.9097,
+        "y": 0.2907,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-hummingbird-garden",
+    "title": "Monteverde Hummingbird Garden",
+    "theme": "monteverde",
+    "fryCount": 6,
+    "image": "/scenes/monteverde-hummingbird-garden.webp",
+    "fryBoxes": [
+      {
+        "x": 0.773,
+        "y": 0.3421,
+        "r": 0.025
+      },
+      {
+        "x": 0.7103,
+        "y": 0.7187,
+        "r": 0.025
+      },
+      {
+        "x": 0.6295,
+        "y": 0.391,
+        "r": 0.025
+      },
+      {
+        "x": 0.3173,
+        "y": 0.7327,
+        "r": 0.025
+      },
+      {
+        "x": 0.5491,
+        "y": 0.6113,
+        "r": 0.025
+      },
+      {
+        "x": 0.8581,
+        "y": 0.8592,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-strangler-fig-hollow",
+    "title": "Monteverde Strangler Fig Hollow",
+    "theme": "monteverde",
+    "fryCount": 7,
+    "image": "/scenes/monteverde-strangler-fig-hollow.webp",
+    "fryBoxes": [
+      {
+        "x": 0.7402,
+        "y": 0.3026,
+        "r": 0.025
+      },
+      {
+        "x": 0.4854,
+        "y": 0.8411,
+        "r": 0.025
+      },
+      {
+        "x": 0.4603,
+        "y": 0.1826,
+        "r": 0.025
+      },
+      {
+        "x": 0.2733,
+        "y": 0.6114,
+        "r": 0.025
+      },
+      {
+        "x": 0.6388,
+        "y": 0.5977,
+        "r": 0.025
+      },
+      {
+        "x": 0.9128,
+        "y": 0.2048,
+        "r": 0.025
+      },
+      {
+        "x": 0.4649,
+        "y": 0.4598,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-zipline-canopy",
+    "title": "Monteverde Zipline Canopy",
+    "theme": "monteverde",
+    "fryCount": 7,
+    "image": "/scenes/monteverde-zipline-canopy.webp",
+    "fryBoxes": [
+      {
+        "x": 0.7248,
+        "y": 0.1517,
+        "r": 0.025
+      },
+      {
+        "x": 0.4996,
+        "y": 0.2793,
+        "r": 0.025
+      },
+      {
+        "x": 0.3798,
+        "y": 0.8219,
+        "r": 0.025
+      },
+      {
+        "x": 0.8511,
+        "y": 0.5211,
+        "r": 0.025
+      },
+      {
+        "x": 0.1293,
+        "y": 0.6004,
+        "r": 0.025
+      },
+      {
+        "x": 0.3436,
+        "y": 0.3292,
+        "r": 0.025
+      },
+      {
+        "x": 0.1983,
+        "y": 0.1697,
+        "r": 0.025
+      }
+    ]
+  },
+  {
+    "id": "monteverde-orchid-fern-ravine",
+    "title": "Monteverde Orchid & Fern Ravine",
+    "theme": "monteverde",
+    "fryCount": 6,
+    "image": "/scenes/monteverde-orchid-fern-ravine.webp",
+    "fryBoxes": [
+      {
+        "x": 0.2208,
+        "y": 0.3041,
+        "r": 0.025
+      },
+      {
+        "x": 0.8551,
+        "y": 0.8728,
+        "r": 0.025
+      },
+      {
+        "x": 0.4492,
+        "y": 0.5291,
+        "r": 0.025
+      },
+      {
+        "x": 0.5828,
+        "y": 0.1869,
+        "r": 0.025
+      },
+      {
+        "x": 0.201,
+        "y": 0.8067,
+        "r": 0.025
+      },
+      {
+        "x": 0.747,
+        "y": 0.263,
+        "r": 0.025
+      }
+    ]
+  }
+]

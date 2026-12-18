@@ -1,0 +1,21 @@
+Title: "Fry-Spy — Art Pipeline". Subtitle: "From a one-paragraph brief to a fair, findable world". Header bar: top-left a small flat golden-yellow McDonald's arches "M" mark, title centered, top-right a "Powered by Google Cloud" badge, thin McDonald's-red line under the header. White background.
+
+LAYOUT: a left-to-right pipeline of six step cards in ONE horizontal row across the middle of the image, each with a round numbered badge "1" to "6" on its top-left corner. Under each step card, directly below and connected by a short thin grey line, a small golden-yellow file "output" chip naming what that step writes. Two background zone containers group the steps: step 1 sits inside a light-blue-bordered zone labeled "VERTEX AI · global"; steps 2 to 6 sit inside a grey-bordered zone labeled "LOCAL PYTHON + PILLOW". Generous padding between cards; nothing overlaps.
+
+STEP CARDS (name in bold, command in monospace below):
+  1. "Generate" — "generate.py --all-scenes". Inside this card, two tiny stacked sub-pills: "Gemini 3.1 Pro · craft prompt" and "Gemini 3.1 Flash Image · render 2K". Output chip: "assets/scenes/raw/<id>.png".
+  2. "Make sprite" — "make_fry_sprite.py". Show a tiny cartoon golden french fry wearing blue sunglasses as the card icon. Output chip: "assets/sprite/magic-fry.png".
+  3. "Composite fries" — "composite_fries.py". Output chip: "assets/detect/<id>.json". Attach a McDonald's-red warning callout under this card: "⚠ Overwrites the master — run once per clean render".
+  4. "Optimize" — "optimize.py". Output chip: "app/public/scenes/<id>.webp".
+  5. "Build catalog" — "build_catalog_json.py". Output chip: "app/src/data/scenes.json".
+  6. "Bake reveal" — "make_reveal_images.py". Output chip: "<id>-reveal.webp".
+
+ARROWS between consecutive step cards, solid charcoal, labeled: 1→2 "decoy-only scene", 2→3 "sprite", 3→4 "scene with N fries", 4→5 "web images", 5→6 "fry positions".
+
+Above the row, a single input card on the far left feeding step 1, labeled "catalog.py + creative_direction.py" with caption "22 briefs · style rules · fry_count 6–8", arrow into step 1 labeled "brief".
+
+On the far right after step 6, a final red-bordered card "Ship" with caption "bump ASSET_V → build → deploy", arrow from step 6 labeled "ready".
+
+Bottom strip, a light grey info bar with one line of text: "Why composite? Image models can't place an exact number of a specific character — so Gemini paints decoys and code places the real Magic Fries."
+
+Flat design, clean sans-serif, large legible labels, generous white space.

@@ -1,0 +1,59 @@
+Create a professional 4K technical diagram in a clean, flat enterprise architecture style with a 16:9 landscape aspect ratio (3840 x 2160 resolution) on a pure white background (#FFFFFF) with generous margins and at least 30% open white space. Use clean, horizontal sans-serif typography (Google Sans or Roboto style) where only the exact literal strings wrapped in double quotes below are rendered as visible text.
+
+### HEADER BAR
+At the very top of the canvas, render a clean full-width corporate header bar:
+- **Top-Left**: A small, flat McDonald's Golden Arches icon in golden yellow (#FFC72C) showing only the arches mark without any wordmark or red box.
+- **Center-Top**: The main project title "Fry-Spy — How It's Set Up" in bold charcoal (#292929), with a smaller medium-gray (#5F6368) subtitle centered directly beneath it reading "Offline art pipeline → static kiosk app → shared leaderboard".
+- **Top-Right**: A clean badge with the official Google Cloud icon and the label "Powered by Google Cloud".
+- **Header Divider**: Directly beneath the header bar, draw a thin horizontal accent line in McDonald's red (#DA291C) spanning the full width of the diagram.
+
+### MAIN LAYOUT (LEFT-TO-RIGHT TOPOLOGY)
+Arrange the main canvas below the header from left to right into two large rounded-rectangle zone containers sitting side by side with generous spacing, followed by an external kiosk device column on the far right. All elements are aligned to a strict invisible grid with wide gaps so no labels, icons, or arrows overlap.
+
+#### ZONE 1 (Left Column — Offline Art Pipeline)
+- **Container**: A large vertical rounded rectangle (12px corner radius) with a very light gray fill (#F8F8F8), subtle drop shadow, and a 2px golden-yellow border (#FFC72C).
+- **Zone Header**: At the top inside the container, render the uppercase zone heading "OFFLINE ART PIPELINE" in medium gray (#5F6368), with a smaller sub-label directly below it reading "dev machine · before the event".
+- **Internal Stack**: Inside this zone, arrange a vertical top-to-bottom chain of five uniform white rounded cards with subtle shadows, centered horizontally:
+  1. **Card 1 (Top)**: Features a clean flat Python code file icon on a white circular backing, the bold charcoal title "catalog.py", and the secondary gray caption "22 scene briefs · fry counts".
+  2. **Card 2**: Features the official Google Cloud Vertex AI icon, the bold charcoal title "Gemini 3.1 Pro", and the caption "Step 1 · writes the scene prompt".
+  3. **Card 3**: Features the official Google Cloud Vertex AI icon, the bold charcoal title "Gemini 3.1 Flash Image", and the caption "Step 2 · paints the world (2K, 16:9)".
+  4. **Card 4**: Features a clean flat image-and-brush glyph icon, the bold charcoal title "Fry compositor (Pillow)", and the caption "pastes exactly N Magic Fries".
+  5. **Card 5 (Bottom)**: Features a clean flat file export glyph icon, the bold charcoal title "Web export", and the caption "WebP scenes · reveal images · scenes.json".
+- **Shared Vertex AI Tag**: Attached neatly to the side of Card 2 and Card 3 (spanning or bracketing both cards), render a small light-gray rounded pill tag with medium-gray text reading "Vertex AI · global · mattrobn-sandbox".
+- **Internal Vertical Arrows**: Connect the five cards sequentially from top to bottom using short, straight downward solid charcoal arrows (#292929) with horizontal italic midpoint labels:
+  - From Card 1 to Card 2: labeled "brief"
+  - From Card 2 to Card 3: labeled "image prompt"
+  - From Card 3 to Card 4: labeled "decoy-only scene"
+  - From Card 4 to Card 5: labeled "scene + fry positions"
+
+#### ZONE 2 (Middle Column — Firebase Cloud Backend)
+- **Container**: A large vertical rounded rectangle (12px corner radius) to the right of Zone 1, with a very light gray fill (#F8F8F8), subtle drop shadow, and a 2px McDonald's red border (#DA291C).
+- **Zone Header**: At the top inside the container, render the uppercase zone heading "FIREBASE · mattrobn-sandbox" in medium gray (#5F6368).
+- **Internal Stack**: Inside this zone, arrange two white rounded cards stacked vertically with generous open space between them:
+  - **Top Card**: Features the official Firebase Hosting icon on a white circular backing, the bold charcoal title "Firebase Hosting", a primary caption "site fry-spy · fry-spy.web.app", and a smaller secondary line directly below reading "static React app + scene images".
+  - **Bottom Card**: Features the official Google Cloud Firestore icon on a white circular backing, the bold charcoal title "Cloud Firestore", and the caption "(default) database · collection scores". Directly beneath this card, display a small rounded amber-yellow (#FFC72C) warning pill badge with dark charcoal text reading "Shared with wwc-creator-kiosk".
+
+#### FAR RIGHT (External Device — Outside All Zones)
+- Positioned to the right of Zone 2 in the open white space outside the zone containers, with wide horizontal separation to accommodate connection labels cleanly.
+- **Device Icon**: A clean, flat vector icon of a wall-mounted touchscreen TV display on a white circular background with a subtle shadow.
+- **Device Labels**: Directly below the icon, render the bold charcoal title "Booth Kiosk", and beneath that the gray caption "browser · touch + Space bar".
+
+### CROSS-ZONE DATA FLOW ARROWS
+Draw clean orthogonal or straight connector lines with rounded arrowheads between the columns. Position every label horizontally along the midpoint of its arrow with clear breathing room so it never crosses a border or touches an icon:
+1. **Build & Deploy Connection**: A dashed golden-yellow arrow (#FBBC04, 6px dash / 4px gap) running from Zone 1 Card 5 ("Web export") to the Zone 2 Top Card ("Firebase Hosting"), labeled "npm run build → firebase deploy".
+2. **App Load Connection**: A solid charcoal arrow (#292929, 3px width) pointing from "Booth Kiosk" on the far right to the Zone 2 Top Card ("Firebase Hosting"), labeled "HTTPS · load game + images".
+3. **Score Write Connection**: A solid orange arrow (#F57C00, 3px width) pointing from "Booth Kiosk" on the far right to the Zone 2 Bottom Card ("Cloud Firestore"), labeled "write score".
+4. **Leaderboard Read Connection**: A solid GCP blue arrow (#4285F4, 3px width) pointing from the Zone 2 Bottom Card ("Cloud Firestore") back to "Booth Kiosk" on the far right, labeled "read top 8 per world + overall".
+
+### LEGEND
+In the bottom-right corner of the canvas, render a compact, clean white rounded rectangle with a thin gray border containing four horizontal arrow key entries stacked neatly:
+- A short solid charcoal arrow next to the label "Request"
+- A short dashed golden-yellow arrow next to the label "Build-time deploy"
+- A short solid blue arrow next to the label "Data read"
+- A short solid orange arrow next to the label "Data write"
+
+### STRICT VISUAL RULES
+- Flat 2D vector illustration only: no 3D perspective, no isometric angles, no glossy gradients, and no dark backgrounds.
+- Render ONLY the components, cards, icons, and connections explicitly described above; do not invent extra cloud services, VPCs, subnets, load balancers, or region boxes.
+- Do NOT render any footer text, version numbers, timestamps, watermarks, or attribution lines anywhere on the image.
+- Never render formatting instructions, font sizes, or hexadecimal color codes as visible text in the diagram.

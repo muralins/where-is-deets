@@ -1,0 +1,11 @@
+{
+  "apiKey": "AIzaSyD28ll5uHtgtZ8TXZT6ZtlOeQvEQr3Ltz8",
+  "appId": "1:838416555944:web:bfdd272fb7c88b5dfb079d",
+  "authDomain": "where-is-deets.firebaseapp.com",
+  "messagingSenderId": "838416555944",
+  "projectId": "where-is-deets",
+  "projectNumber": "838416555944",
+  "storageBucket": "where-is-deets.firebasestorage.app",
+  "version": "2",
+  "firestoreDatabaseId": "where-is-deets-db"
+}

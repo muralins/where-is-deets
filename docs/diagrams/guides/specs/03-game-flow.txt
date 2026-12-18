@@ -1,0 +1,27 @@
+Title: "Fry-Spy — Game Flow". Subtitle: "Six screens, one loop". Header bar: top-left a small flat golden-yellow McDonald's arches "M" mark, title centered, top-right a "Powered by Google Cloud" badge, thin McDonald's-red line under the header. White background.
+
+LAYOUT: a state-machine diagram. Six large rounded screen cards arranged as a clockwise loop in two rows of three: TOP ROW left to right: "Name", "Intro", "Countdown". BOTTOM ROW right to left: "Playing", "Results", "Leaderboard" (so "Playing" is directly below "Countdown" and "Leaderboard" is directly below "Name"). Each card looks like a small simplified kiosk screen (a rounded rectangle with a thin red top bar) with the screen name in bold and a one-line caption underneath. A narrow data panel sits on the far right side. Generous spacing; no overlapping.
+
+SCREEN CARDS and captions:
+  - "Name" — "type a name or Surprise Me"
+  - "Intro" — "Family Day welcome + how to play"
+  - "Countdown" — "5 · 4 · 3 · 2 · 1 — next world preloads"
+  - "Playing" — "tap fries · zoom ＋/－ · drag to pan · timer counts up". Draw a tiny cartoon golden fry wearing blue sunglasses on this card.
+  - "Results" — "confetti · your time · every fry circled"
+  - "Leaderboard" — "top 8 this world · top 8 all-time"
+
+TRANSITION ARROWS (solid charcoal, every one labeled):
+  - "Name" → "Intro": "Let's go"
+  - "Intro" → "Countdown": "Play"
+  - "Countdown" → "Playing": "GO!"
+  - "Playing" → "Results": "all fries found, or I'm Done / Space"
+  - "Results" → "Leaderboard": "Save score"
+  - "Leaderboard" → "Countdown": long curved arrow through the centre of the loop, golden-yellow, labeled "Next World (never the same one twice)"
+  - "Results" → "Countdown": thinner golden-yellow arrow labeled "Play again"
+  - one dashed grey arrow from the bottom-left corner of the loop back to "Name" labeled "Home (from any screen)"
+
+DATA PANEL (far right, blue #4285F4 border), header "Cloud Firestore · scores" with the Firestore icon. Inside, a small field list in monospace: "name", "sceneId", "sceneTitle", "timeMs", "fryCount", "createdAt". Two arrows to the panel: orange arrow from "Results" labeled "create score"; blue arrow from the panel to "Leaderboard" labeled "query fastest timeMs".
+
+Small grey rule callout attached to "Playing": "A tap counts if it lands within 5% of the image width of a hidden fry".
+
+Flat design, clean sans-serif, large horizontal labels, generous white space.

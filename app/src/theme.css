@@ -1,0 +1,208 @@
+:root {
+  /* Costa Rica Rainforest palette */
+  --mcd-red: #1b7a43;
+  --mcd-red-deep: #11522c;
+  --mcd-yellow: #ffd23f;
+  --mcd-yellow-deep: #e6a800;
+  --mcd-green: #0fa968;
+  --mcd-green-deep: #0a7c4c;
+  --charcoal: #1e2d24;
+  --ink: #132219;
+  --cream: #f4fbf5;
+  --paper: #fcfffc;
+  --blue: #1fa2ff;
+
+  --font-display: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+
+  --radius-pill: 9999px;
+  --radius-card: 30px;
+  --radius-frame: 36px;
+
+  --shadow-pop: 0 9px 0 rgba(0, 0, 0, 0.16);
+  --shadow-soft: 0 22px 50px rgba(60, 20, 0, 0.28);
+  --shadow-chip: 0 6px 16px rgba(0, 0, 0, 0.22);
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body, #root { margin: 0; height: 100%; height: 100dvh; width: 100%; overflow: hidden; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: #2a1605;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  user-select: none;
+  touch-action: manipulation; /* prevent double-tap-to-zoom on touch booths */
+}
+
+#root { position: relative; }
+
+h1, h2, h3 { font-family: var(--font-display); margin: 0; line-height: 1.02; }
+
+.stage { position: absolute; inset: 0; overflow: hidden; }
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(14px, 3.5vmin, 44px);
+}
+
+/* ---------- Buttons (candy 3D pills) ---------- */
+.btn {
+  font-family: var(--font-display);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  border-radius: var(--radius-pill);
+  padding: clamp(14px, 2.3vmin, 21px) clamp(28px, 4.2vmin, 52px);
+  font-size: clamp(18px, 2.7vmin, 29px);
+  color: #fff;
+  box-shadow: var(--shadow-pop), inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 90ms ease, filter 120ms ease, box-shadow 120ms ease;
+  letter-spacing: 0.3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.btn:hover { filter: brightness(1.05); transform: translateY(-2px); }
+.btn:active { transform: translateY(7px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18), inset 0 2px 0 rgba(255, 255, 255, 0.25); }
+.btn-green { background: linear-gradient(180deg, #12a86f, var(--mcd-green)); }
+.btn-green:active { background: var(--mcd-green-deep); }
+.btn-red { background: linear-gradient(180deg, #ef3b2d, var(--mcd-red)); }
+.btn-red:active { background: var(--mcd-red-deep); }
+.btn-yellow { background: linear-gradient(180deg, #ffd55a, var(--mcd-yellow)); color: var(--ink); }
+.btn-yellow:active { background: var(--mcd-yellow-deep); }
+.btn-ghost { background: rgba(255, 255, 255, 0.16); color: #fff; box-shadow: none; border: 2.5px solid rgba(255, 255, 255, 0.65); }
+.btn-ghost:hover { background: rgba(255, 255, 255, 0.26); }
+.btn:disabled { opacity: 0.5; cursor: default; transform: none; filter: none; }
+
+.card {
+  background: var(--paper);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+/* ---------- Brand chips ---------- */
+.chip-light {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 16px;
+  padding: 5px 13px;
+  box-shadow: var(--shadow-chip);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.chip-dark {
+  background: rgba(28, 22, 16, 0.86);
+  color: #fff;
+  border-radius: 18px;
+  padding: 8px 14px;
+  box-shadow: var(--shadow-chip);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* ---------- The fun game FRAME ---------- */
+.game-frame {
+  position: absolute;
+  inset: clamp(6px, 1vmin, 14px);
+  border-radius: var(--radius-frame);
+  background: linear-gradient(160deg, #fff3cf 0%, #ffe08a 100%);
+  padding: clamp(5px, 0.9vmin, 10px);
+  box-shadow: var(--shadow-soft), inset 0 0 0 4px var(--mcd-red), inset 0 0 0 9px var(--mcd-yellow);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3px, 0.6vmin, 7px);
+}
+.frame-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: clamp(1px, 0.3vmin, 4px) clamp(8px, 1.4vmin, 16px);
+}
+.frame-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #20140a;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.18);
+}
+
+/* ---------- Title ---------- */
+.title-fryspy {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--mcd-red);
+  letter-spacing: 1px;
+  text-shadow:
+    -3px -3px 0 #fff, 3px -3px 0 #fff, -3px 3px 0 #fff, 3px 3px 0 #fff,
+    0 6px 0 var(--mcd-red-deep),
+    0 9px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Animations ---------- */
+@keyframes floaty { 0%,100%{transform:translateY(0) rotate(var(--rot,0deg));} 50%{transform:translateY(-22px) rotate(var(--rot,0deg));} }
+@keyframes bob { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+@keyframes wiggle { 0%,100%{transform:rotate(-6deg);} 50%{transform:rotate(6deg);} }
+@keyframes pulse-glow { 0%,100%{transform:scale(1);filter:drop-shadow(0 0 0 rgba(255,199,44,0));} 50%{transform:scale(1.05);filter:drop-shadow(0 0 26px rgba(255,199,44,0.6));} }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes gradient-shift { 0%{background-position:0% 50%;} 50%{background-position:100% 50%;} 100%{background-position:0% 50%;} }
+@keyframes sheen { 0%{transform:translateX(-120%);} 60%,100%{transform:translateX(220%);} }
+
+.anim-float { animation: floaty 5s ease-in-out infinite; }
+.anim-bob { animation: bob 2.2s ease-in-out infinite; }
+.anim-wiggle { animation: wiggle 1.6s ease-in-out infinite; }
+.anim-pulse { animation: pulse-glow 1.8s ease-in-out infinite; }
+.anim-spin { animation: spin-slow 9s linear infinite; }
+
+/* Animated warm background with a soft sunburst + vignette. */
+.warm-bg {
+  background: linear-gradient(150deg, #d4f1be 0%, #ffe680 55%, #b5ead7 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+input { font-family: var(--font-display); }
+
+/* ---------- Mobile responsive adjustments ---------- */
+.show-mobile-inline { display: none; }
+
+@media (max-width: 640px) {
+  .hide-mobile { display: none !important; }
+  .show-mobile-inline { display: inline-flex; }
+
+  .chip-light {
+    border-radius: 12px;
+    padding: 4px 8px;
+    gap: 5px;
+  }
+
+  .game-frame {
+    inset: 4px;
+    border-radius: 20px;
+    padding: 4px;
+    box-shadow: var(--shadow-soft), inset 0 0 0 2.5px var(--mcd-red), inset 0 0 0 5px var(--mcd-yellow);
+    gap: 4px;
+  }
+
+  .frame-bar {
+    gap: 6px;
+    padding: 2px 4px;
+  }
+
+  .frame-stage {
+    border-radius: 14px;
+  }
+}

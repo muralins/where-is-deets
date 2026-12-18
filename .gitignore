@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+app/dist/
+app/.env
+.firebase/
+*.log
+
+# Large generated 4K masters are archived locally, not committed
+assets/scenes/raw/*.png
+assets/characters/raw/*.png
+
+# OS
+.DS_Store
+
+# Optional clean (pre-composite) copies of scene masters
+assets/scenes/raw-clean/
+
+# Full-resolution diagram masters (docs keep a downscaled copy)
+docs/diagrams/guides/masters/

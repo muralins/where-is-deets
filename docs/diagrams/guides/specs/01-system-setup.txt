@@ -1,0 +1,28 @@
+Title: "Fry-Spy — How It's Set Up". Subtitle under the title: "Offline art pipeline → static kiosk app → shared leaderboard". Header bar exactly like a corporate architecture diagram: top-left a small flat golden-yellow McDonald's arches "M" mark, title centered, top-right a "Powered by Google Cloud" badge, thin McDonald's-red line under the header. White background.
+
+LAYOUT: left-to-right, three zone containers side by side with generous padding, plus one device icon on the far right. Clear margins between all elements. Nothing overlaps.
+
+ZONE 1 (left, golden-yellow #FFC72C border), zone label "OFFLINE ART PIPELINE", small sub-label "dev machine · before the event". Inside, a vertical top-to-bottom chain of five rounded cards:
+  1. card "catalog.py" with caption "22 scene briefs · fry counts"
+  2. card with a Vertex AI icon: "Gemini 3.1 Pro" caption "Step 1 · writes the scene prompt"
+  3. card with a Vertex AI icon: "Gemini 3.1 Flash Image" caption "Step 2 · paints the world (2K, 16:9)"
+  4. card with a simple image/brush glyph: "Fry compositor (Pillow)" caption "pastes exactly N Magic Fries"
+  5. card with a file glyph: "Web export" caption "WebP scenes · reveal images · scenes.json"
+  Arrows between them top to bottom labeled: 1→2 "brief", 2→3 "image prompt", 3→4 "decoy-only scene", 4→5 "scene + fry positions".
+  A small grey tag attached to cards 2 and 3 reading "Vertex AI · global · mattrobn-sandbox".
+
+ZONE 2 (middle, McDonald's red #DA291C border), zone label "FIREBASE · mattrobn-sandbox". Inside two cards stacked vertically with space between:
+  - top card with the Firebase Hosting icon: "Firebase Hosting" caption "site fry-spy · fry-spy.web.app" and a smaller line "static React app + scene images"
+  - bottom card with the Cloud Firestore icon: "Cloud Firestore" caption "(default) database · collection scores". Beneath it a small amber warning pill: "Shared with wwc-creator-kiosk".
+
+FAR RIGHT (outside the zones): a wall-mounted touchscreen TV icon labeled "Booth Kiosk" with caption "browser · touch + Space bar".
+
+CONNECTIONS (every arrow labeled):
+  - Dashed golden-yellow arrow from ZONE 1 card 5 "Web export" to "Firebase Hosting", label "npm run build → firebase deploy".
+  - Solid charcoal arrow from "Booth Kiosk" to "Firebase Hosting", label "HTTPS · load game + images".
+  - Solid orange arrow from "Booth Kiosk" to "Cloud Firestore", label "write score".
+  - Solid blue arrow from "Cloud Firestore" to "Booth Kiosk", label "read top 8 per world + overall".
+
+LEGEND box bottom-right with four entries: solid charcoal "Request", dashed yellow "Build-time deploy", blue "Data read", orange "Data write".
+
+Generous white space, flat design, large legible horizontal labels.

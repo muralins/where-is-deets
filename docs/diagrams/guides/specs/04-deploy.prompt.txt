@@ -1,0 +1,50 @@
+Create a professional 4K technical diagram in a 16:9 landscape aspect ratio using a flat, modern enterprise vector design on a pure white background with generous padding and at least 30% open white space. Use a clean sans-serif typeface (such as Google Sans or Roboto) for headings and labels, and a clean monospace font for code commands and cache values. All text must be strictly horizontal, sharp, and legible, with no overlapping elements.
+
+**Header Bar (Full Width at Top):**
+- **Top-Left:** A small, flat golden-yellow McDonald's Golden Arches mark (the iconic golden arches symbol only, with no wordmark and no red background box).
+- **Center-Top:** The primary title in bold dark charcoal text reading "Fry-Spy — Shipping a Build", with a smaller muted gray subtitle directly beneath it reading "Hosting is safe to deploy any time — Firestore rules are not".
+- **Top-Right:** A clean badge featuring the official Google Cloud icon and text reading "Powered by Google Cloud".
+- **Header Divider:** Directly below the header bar, draw a thin, crisp McDonald's crimson-red accent line spanning the full width of the canvas.
+
+**Workspace Layout:**
+Divide the main canvas below the header line into two well-spaced sections: the left two-thirds containing two vertically stacked horizontal swim lanes, and the right one-third containing a tall reference panel.
+
+**Top Swim Lane (Left Two-Thirds, Upper Section):**
+- Draw a large rounded rectangle container with a very light gray fill, a subtle drop shadow, and a solid Google-green border.
+- In the top-left corner inside the lane, place a bold section label reading "EVERY RELEASE · HOSTING".
+- Arrange a left-to-right horizontal workflow of white rounded cards with subtle shadows, connected by short, solid dark-charcoal arrows with rounded arrowheads and centered italic connection labels:
+  1. **Decision Diamond:** Start on the left with a white diamond decision shape accented with a golden-yellow border displaying the text "Art changed?".
+     - **Lower Branch ("yes"):** From the bottom corner of the diamond, draw a solid charcoal arrow labeled "yes" routing down and right into a small white rounded card reading "Run art pipeline", followed by a short solid charcoal arrow into another small white rounded card reading "Bump ASSET_V (scenes.ts)".
+     - **Main Branch ("no"):** From the right corner of the diamond, draw a straight horizontal solid charcoal arrow labeled "no" bypassing the two lower art cards.
+     - **Merge:** Both paths converge into a solid charcoal arrow labeled "ready" pointing into the next main step card.
+  2. **Step 2 Card:** A white rounded card displaying the text "Bump build N (App.tsx)".
+  3. **Arrow:** A short solid charcoal arrow pointing right, labeled "build".
+  4. **Step 3 Card:** A white rounded card displaying the primary label "npm run build" with a smaller monospace caption directly beneath it reading "→ app/dist".
+  5. **Arrow:** A short solid charcoal arrow pointing right, labeled "upload".
+  6. **Step 4 Card:** A white rounded card featuring an official Firebase Hosting icon centered on a white circular badge above the monospace text "firebase deploy --only hosting".
+  7. **Arrow:** A short solid charcoal arrow pointing right, labeled "release".
+  8. **End Card:** A white rounded card with a golden-yellow highlight border featuring a clean blue globe icon above the bold text "fry-spy.web.app" and a smaller green caption beneath it reading "live in seconds".
+
+**Bottom Swim Lane (Left Two-Thirds, Lower Section):**
+- Directly below the top swim lane, separated by generous white space, draw a second large rounded rectangle container with a very light gray fill, subtle drop shadow, and a solid McDonald's crimson-red border.
+- In the top-left corner inside the lane, place a bold section label reading "ONLY WHEN RULES OR INDEXES CHANGE · FIRESTORE".
+- Arrange a left-to-right horizontal chain of three white rounded step cards connected by solid dark-charcoal arrows:
+  1. **Step 1 Card:** A white rounded card displaying the text "Edit firestore.rules".
+  2. **Arrow:** A solid charcoal arrow pointing right, labeled "check".
+  3. **Step 2 Card:** A white rounded card featuring a clean flat two-documents comparison glyph above the text "Diff against wwc-creator-kiosk rules".
+  4. **Arrow:** A solid charcoal arrow pointing right, labeled "union confirmed".
+  5. **Step 3 Card:** A white rounded card featuring an official Firebase / Google Cloud Firestore icon centered on a white circular badge above the monospace text "firebase deploy --only firestore".
+- **Warning Banner:** Along the bottom of this red-bordered lane, render a prominent full-width crimson-red warning bar with a pale red fill, a solid red border, and bold dark-charcoal text reading: "One ruleset per database — this file must be the UNION of Fry-Spy + WWC Creator Kiosk rules. A trimmed file locks the kiosk out."
+
+**Right Reference Panel (Right One-Third):**
+- Aligned vertically with the two swim lanes on the right third of the image, draw a tall rounded rectangle container with a very light gray fill, subtle shadow, and a medium-gray border.
+- At the top of the panel, place a bold dark-charcoal header reading "Cache headers (firebase.json)".
+- Inside the panel, display a clean, structured three-row table on a white rounded card background with subtle row dividers and small right-pointing arrows separating the three columns in each row:
+  - **Row 1:** "index.html and /" → "no-cache" → "new deploy shows instantly"
+  - **Row 2:** "JS / CSS (hashed)" → "1 year, immutable" → "safe: filenames change"
+  - **Row 3:** "Images (.webp .png .svg)" → "1 hour" → "bump ?v=ASSET_V on new art"
+- Directly below the table inside the panel, render a clean callout box accented in golden yellow containing the note: "Stale pictures after a deploy? ASSET_V wasn't bumped."
+
+**Visual Quality Rules:**
+- Strictly flat 2D technical illustration—no 3D bevels, no gradients, no glossy effects, and no footer text, watermarks, or extra icons outside the described elements.
+- Render only the exact double-quoted strings specified above as visible text in the image.

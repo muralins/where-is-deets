@@ -1,0 +1,52 @@
+Create a professional 4K technical diagram in a flat, clean vector style with a 16:9 landscape aspect ratio and a pure white background, featuring generous whitespace and crisp horizontal sans-serif typography.
+
+**HEADER BAR**
+Across the top of the canvas, render a clean header bar:
+- Top-left: A small, flat golden-yellow McDonald's Golden Arches "M" mark (arches only, no wordmark, no background box).
+- Center-top: The main title in bold dark charcoal text reading "Fry-Spy — Game Flow", with a smaller medium-gray subtitle directly beneath it reading "Six screens, one loop".
+- Top-right: A badge reading "Powered by Google Cloud" next to the official Google Cloud icon.
+- Directly below the header bar: A thin, crisp McDonald's red horizontal accent line spanning the full width of the diagram.
+
+**MAIN LAYOUT — STATE-MACHINE LOOP (LEFT & CENTER)**
+Occupying the main area of the canvas is a state-machine diagram composed of six large rounded rectangular screen cards arranged in a spacious clockwise loop across two rows of three cards each. Each card looks like a simplified kiosk screen: a light-gray or white rounded rectangle with a subtle drop shadow and a thin McDonald's red top border bar. Inside each card, display the screen name in bold dark charcoal text and a one-line caption directly underneath in smaller medium-gray text:
+
+*Top Row (arranged left to right):*
+1. Top-Left Card: Title "Name" with caption "type a name or Surprise Me".
+2. Top-Center Card: Title "Intro" with caption "Family Day welcome + how to play".
+3. Top-Right Card: Title "Countdown" with caption "5 · 4 · 3 · 2 · 1 — next world preloads".
+
+*Bottom Row (arranged right to left, aligned vertically with the top row):*
+4. Bottom-Right Card (directly below "Countdown"): Title "Playing" with caption "tap fries · zoom ＋/－ · drag to pan · timer counts up". Inside the corner of this card, draw a tiny flat cartoon golden french fry wearing blue sunglasses. Attached to the edge of the "Playing" card is a small, clean light-grey rounded callout box containing medium-gray text reading "A tap counts if it lands within 5% of the image width of a hidden fry".
+5. Bottom-Center Card (directly below "Intro"): Title "Results" with caption "confetti · your time · every fry circled".
+6. Bottom-Left Card (directly below "Name"): Title "Leaderboard" with caption "top 8 this world · top 8 all-time".
+
+**TRANSITION ARROWS (CLOCKWISE LOOP & SHORTCUTS)**
+Connect the six screen cards with clean, non-overlapping arrows. All arrow labels must be horizontal, legible, and positioned neatly at the midpoint of each path:
+- From "Name" pointing right to "Intro": A solid dark charcoal arrow labeled "Let's go".
+- From "Intro" pointing right to "Countdown": A solid dark charcoal arrow labeled "Play".
+- From "Countdown" pointing down to "Playing": A solid dark charcoal arrow labeled "GO!".
+- From "Playing" pointing left to "Results": A solid dark charcoal arrow labeled "all fries found, or I'm Done / Space".
+- From "Results" pointing left to "Leaderboard": A solid dark charcoal arrow labeled "Save score".
+- From "Leaderboard" curving up and right through the open center of the loop to "Countdown": A prominent long curved golden-yellow solid arrow labeled "Next World (never the same one twice)".
+- From "Results" angling up and right to "Countdown": A thinner golden-yellow solid arrow labeled "Play again".
+- From the bottom-left corner of the loop pointing straight up back to "Name": A dashed medium-grey arrow labeled "Home (from any screen)".
+
+**DATA PANEL (FAR RIGHT)**
+On the far right side of the canvas, separated from the state-machine loop by generous whitespace, render a narrow vertical rounded rectangular container with a solid Google Cloud blue border and a very light gray fill:
+- Panel Header: Display the official Google Cloud Firestore icon on a white circular background next to bold dark charcoal text reading "Cloud Firestore · scores".
+- Panel Body: Inside the panel, display a clean vertical list of six field names rendered in a crisp monospace font in dark charcoal:
+  "name"
+  "sceneId"
+  "sceneTitle"
+  "timeMs"
+  "fryCount"
+  "createdAt"
+
+**DATA CONNECTIONS**
+Draw two clean horizontal/angled data flow arrows connecting the bottom row of the state machine to the "Cloud Firestore · scores" panel on the right, routed cleanly around the cards without crossing text:
+- From the "Results" card pointing to the "Cloud Firestore · scores" panel: A solid orange write arrow labeled "create score".
+- From the "Cloud Firestore · scores" panel pointing to the "Leaderboard" card: A solid Google Cloud blue read arrow labeled "query fastest timeMs".
+
+**VISUAL GUARDRAILS**
+- Strictly flat 2D vector graphic design; no 3D effects, no glossy gradients, and no dark backgrounds.
+- Render ONLY the exact quoted text strings specified above; do not render any font sizes, color names, layout instructions, or footer text anywhere on the image.

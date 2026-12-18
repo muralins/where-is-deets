@@ -1,0 +1,26 @@
+Title: "Fry-Spy — Shipping a Build". Subtitle: "Hosting is safe to deploy any time — Firestore rules are not". Header bar: top-left a small flat golden-yellow McDonald's arches "M" mark, title centered, top-right a "Powered by Google Cloud" badge, thin McDonald's-red line under the header. White background.
+
+LAYOUT: two horizontal swim lanes stacked top and bottom, plus a reference panel on the right third of the image. Generous padding; nothing overlaps.
+
+TOP LANE (green #34A853 border), lane label "EVERY RELEASE · HOSTING". Left-to-right chain of rounded step cards:
+  1. diamond decision "Art changed?" — "yes" arrow down-and-right into a small card "Run art pipeline" then into card "Bump ASSET_V (scenes.ts)"; "no" arrow straight right, skipping them.
+  2. card "Bump build N (App.tsx)"
+  3. card "npm run build" caption "→ app/dist"
+  4. card with Firebase Hosting icon "firebase deploy --only hosting"
+  5. end card with a globe icon "fry-spy.web.app" caption "live in seconds"
+  Short solid charcoal arrows between the cards, each with a tiny label: 1→2 "ready", 2→3 "build", 3→4 "upload", 4→5 "release".
+
+BOTTOM LANE (McDonald's red #DA291C border), lane label "ONLY WHEN RULES OR INDEXES CHANGE · FIRESTORE". Left-to-right chain:
+  1. card "Edit firestore.rules"
+  2. card "Diff against wwc-creator-kiosk rules" with a small two-documents glyph
+  3. card with Firestore icon "firebase deploy --only firestore"
+  Arrows labeled 1→2 "check", 2→3 "union confirmed".
+  Under the lane, a red warning banner: "One ruleset per database — this file must be the UNION of Fry-Spy + WWC Creator Kiosk rules. A trimmed file locks the kiosk out."
+
+RIGHT REFERENCE PANEL (grey border), header "Cache headers (firebase.json)". A clean three-row table:
+  - row "index.html and /" → "no-cache" → "new deploy shows instantly"
+  - row "JS / CSS (hashed)" → "1 year, immutable" → "safe: filenames change"
+  - row "Images (.webp .png .svg)" → "1 hour" → "bump ?v=ASSET_V on new art"
+  Below the table a small note: "Stale pictures after a deploy? ASSET_V wasn't bumped."
+
+Flat design, clean sans-serif, large legible horizontal labels, generous white space.

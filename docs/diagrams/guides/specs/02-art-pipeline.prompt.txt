@@ -1,0 +1,79 @@
+Create a professional 4K technical diagram in a clean, flat 16:9 landscape layout on a pure white background with generous margins and white space, using a crisp modern sans-serif typeface for labels and a clean monospace typeface for code commands and file paths.
+
+**Header Bar (Top of Canvas):**
+- **Top-Left**: A small, flat McDonald's Golden Arches "M" mark in golden yellow (arches only, no wordmark, no red box).
+- **Top-Center**: Bold charcoal title reading "Fry-Spy — Art Pipeline" with a medium-gray subtitle directly beneath it reading "From a one-paragraph brief to a fair, findable world".
+- **Top-Right**: A clean pill badge reading "Powered by Google Cloud" accompanied by the official Google Cloud icon.
+- **Header Divider**: A thin, full-width horizontal accent line in McDonald's red directly beneath the header bar.
+
+**Main Pipeline Layout (Center of Canvas):**
+Arrange a single horizontal left-to-right row of six uniform white rounded step cards across the middle of the canvas, with generous spacing between every card so that no text, arrows, or containers overlap. Group the six step cards inside two distinct background zone containers with rounded corners and subtle light fills:
+- **Left Zone Container (enclosing Step 1)**: A light-blue-bordered rounded rectangle with a very pale blue tint, labeled at the top-left inside the border in medium-gray uppercase text reading "VERTEX AI · global".
+- **Right Zone Container (enclosing Steps 2 through 6)**: A medium-gray-bordered rounded rectangle with a very light gray fill, labeled at the top-left inside the border in medium-gray uppercase text reading "LOCAL PYTHON + PILLOW".
+
+**Input Card (Above Step 1 on the Far Left):**
+- Directly above the "VERTEX AI · global" zone on the far left, place a clean white rounded input card with a subtle border.
+- Inside the input card, render the bold monospace title "catalog.py + creative_direction.py" and a smaller medium-gray caption below it reading "22 briefs · style rules · fry_count 6–8".
+- Draw a solid charcoal downward arrow from this input card into the top of Step 1, with a clean label beside the arrow midpoint reading "brief".
+
+**Six Horizontal Step Cards (Left to Right):**
+Each step card is a white rounded rectangle with a subtle drop shadow and a circular golden-yellow badge on its top-left corner displaying its step number in bold charcoal text. Directly beneath each step card, connected by a short, thin vertical gray line, place a small golden-yellow rounded pill chip displaying the output file path in dark charcoal monospace text:
+
+- **Step Card 1 (inside the "VERTEX AI · global" zone)**:
+  - Top-left round badge: "1"
+  - Bold charcoal title: "Generate"
+  - Monospace command below title: "generate.py --all-scenes"
+  - Inside the lower half of this card, stack two tiny rounded light-blue sub-pills vertically: the top sub-pill reads "Gemini 3.1 Pro · craft prompt" and the bottom sub-pill reads "Gemini 3.1 Flash Image · render 2K".
+  - Connected below by a short thin gray vertical line to a golden-yellow output chip reading "assets/scenes/raw/<id>.png".
+
+- **Step Card 2 (first card inside the "LOCAL PYTHON + PILLOW" zone)**:
+  - Top-left round badge: "2"
+  - Card icon: A tiny flat cartoon golden french fry character wearing blue sunglasses, centered above the title.
+  - Bold charcoal title: "Make sprite"
+  - Monospace command below title: "make_fry_sprite.py"
+  - Connected below by a short thin gray vertical line to a golden-yellow output chip reading "assets/sprite/magic-fry.png".
+
+- **Step Card 3 (inside the "LOCAL PYTHON + PILLOW" zone)**:
+  - Top-left round badge: "3"
+  - Bold charcoal title: "Composite fries"
+  - Monospace command below title: "composite_fries.py"
+  - Connected below by a short thin gray vertical line to a golden-yellow output chip reading "assets/detect/<id>.json".
+  - Directly under this card and its output chip, attach a distinct McDonald's-red-bordered warning callout pill on a very pale red background with crisp red-and-charcoal text reading "⚠ Overwrites the master — run once per clean render".
+
+- **Step Card 4 (inside the "LOCAL PYTHON + PILLOW" zone)**:
+  - Top-left round badge: "4"
+  - Bold charcoal title: "Optimize"
+  - Monospace command below title: "optimize.py"
+  - Connected below by a short thin gray vertical line to a golden-yellow output chip reading "app/public/scenes/<id>.webp".
+
+- **Step Card 5 (inside the "LOCAL PYTHON + PILLOW" zone)**:
+  - Top-left round badge: "5"
+  - Bold charcoal title: "Build catalog"
+  - Monospace command below title: "build_catalog_json.py"
+  - Connected below by a short thin gray vertical line to a golden-yellow output chip reading "app/src/data/scenes.json".
+
+- **Step Card 6 (last card inside the "LOCAL PYTHON + PILLOW" zone)**:
+  - Top-left round badge: "6"
+  - Bold charcoal title: "Bake reveal"
+  - Monospace command below title: "make_reveal_images.py"
+  - Connected below by a short thin gray vertical line to a golden-yellow output chip reading "<id>-reveal.webp".
+
+**Final Card (Far Right, Outside the Zone Containers):**
+- To the right of Step 6, outside the "LOCAL PYTHON + PILLOW" zone, place a white rounded card with a crisp McDonald's-red border.
+- Inside this card, render the bold charcoal title "Ship" with a smaller medium-gray caption below it reading "bump ASSET_V → build → deploy".
+
+**Horizontal Data Flow Arrows (Left to Right Across the Row):**
+Connect consecutive cards with solid charcoal horizontal arrows featuring rounded arrowheads and clean italic medium-gray labels positioned neatly above each arrow shaft:
+- From Step 1 to Step 2 (crossing from the "VERTEX AI · global" zone into the "LOCAL PYTHON + PILLOW" zone): arrow labeled "decoy-only scene".
+- From Step 2 to Step 3: arrow labeled "sprite".
+- From Step 3 to Step 4: arrow labeled "scene with N fries".
+- From Step 4 to Step 5: arrow labeled "web images".
+- From Step 5 to Step 6: arrow labeled "fry positions".
+- From Step 6 to the final "Ship" card: arrow labeled "ready".
+
+**Bottom Info Bar:**
+- Along the bottom of the canvas, spanning the width of the pipeline with generous margin around it, place a flat light-gray rounded info bar containing a single centered line of charcoal text reading "Why composite? Image models can't place an exact number of a specific character — so Gemini paints decoys and code places the real Magic Fries."
+
+**Visual Restraint & Cleanliness:**
+- Use flat 2D vector styling only—no 3D effects, no glossy gradients, no extra icons, no legend box, and no footer text.
+- All text must be strictly horizontal, sharp, and legible, rendering only the exact quoted strings specified above.
