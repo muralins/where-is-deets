@@ -13,7 +13,7 @@ export function DeetsSprite({
 }) {
   return (
     <img
-      src="/deets.png"
+      src="/deets.png?v=8"
       alt="Deets"
       draggable={false}
       className={className}
